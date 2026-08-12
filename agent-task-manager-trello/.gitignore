@@ -1,0 +1,28 @@
+# Credenciais — nunca versionar
+.env
+.env.local
+*.key
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ADK — sessões locais de desenvolvimento
+.adk/
+*.db
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
