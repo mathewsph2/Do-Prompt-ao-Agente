@@ -1,8 +1,15 @@
 # Agent 04 — Agente de Organização de Tarefas com Trello
 
 **Bootcamp:** CI&T — Do Prompt ao Agente
-**Data da implementação:** 07/08/2026
+
 **Tutorial de origem:** [digitalinnovationone/agent-carbon-footprint — agent04](https://github.com/digitalinnovationone/agent-carbon-footprint/blob/main/agents/agent04/readme.md)
+
+---
+
+## 1. Introdução
+
+Agente conversacional construído com o **Google Agent Development Kit (ADK)** que gerencia tarefas diretamente em um quadro do **Trello**. O agente inicia a conversa perguntando as atividades do dia e, a partir de linguagem natural, cria cartões, lista tarefas por status e move cartões entre colunas.
+
 
 ### Estrutura
 
@@ -19,11 +26,7 @@
     └── .gitignore
 ```
 
----
 
-## 1. Objetivo
-
-Configurar e executar um agente conversacional construído com o **Google Agent Development Kit (ADK)** que gerencia tarefas diretamente em um quadro do **Trello**. O agente inicia a conversa perguntando as atividades do dia e, a partir de linguagem natural, cria cartões, lista tarefas por status e move cartões entre colunas.
 
 ---
 
